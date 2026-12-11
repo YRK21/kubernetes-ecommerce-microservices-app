@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/akuriprabh/kubernetes-ecommerce-microservices-app.git
+    repoURL: https://github.com/YRK21/kubernetes-ecommerce-microservices-app.git
     path: frontend/appliances
     targetRevision: main
   destination:
